@@ -45,3 +45,5 @@ application-*.properties
 *.sqlite
 *.mv.db
 *.h2.db
+config.bat
+node_modules
